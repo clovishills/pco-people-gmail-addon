@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# clasp (if you use it to sync with Apps Script)
+.clasp.json
+.clasprc.json
+
+# Node (if you add tooling later)
+node_modules/
+npm-debug.log*
+
+# Local environment
+.env
+.env.local
+
+# Test fixtures with real data
+*.local.json
+fixtures/local/
