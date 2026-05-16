@@ -97,6 +97,11 @@ This is a community resource, not a commercial product. The maintainers are chur
 
 If you build something cool on top of it, [open a PR](CONTRIBUTING.md) and share it with the community.
 
+## Microsoft Outlook / M365 version?
+
+Several people have asked. The short answer: not from me, at least not right now. This started as an internal tool for my own team, and maintaining the Gmail version is the commitment I can sustain.
+The PCO API wrapper in this repo (src/Pco.gs) is the trickiest part and ports cleanly to any platform — anyone wanting to build an Outlook version is welcome to fork it, use it as a starting point, or open a discussion thread to find collaborators. If a community-maintained Outlook version emerges, I’m happy to link to it from here.
+
 ## Not affiliated with Planning Center or Google
 
 This project is independent, not endorsed by or affiliated with Planning Center Online or Google. "Planning Center" and "Gmail" are trademarks of their respective owners and are used here only to describe what this add-on integrates with.
